@@ -1,0 +1,76 @@
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    192.168.55.90             
+9090/tcp                   ALLOW IN    192.168.55.90             
+9100/tcp                   ALLOW IN    192.168.55.90             
+22/tcp                     ALLOW IN    127.0.0.1                 
+9090/tcp                   ALLOW IN    127.0.0.1                 
+9100/tcp                   ALLOW IN    127.0.0.1                 
+3000/tcp                   ALLOW IN    192.168.55.10             
+3000/tcp                   ALLOW IN    192.168.55.11             
+3000/tcp                   ALLOW IN    192.168.55.12             
+3000/tcp                   ALLOW IN    192.168.55.13             
+3000/tcp                   ALLOW IN    192.168.55.14             
+3000/tcp                   ALLOW IN    192.168.55.15             
+3000/tcp                   ALLOW IN    192.168.55.16             
+3000/tcp                   ALLOW IN    192.168.55.17             
+3000/tcp                   ALLOW IN    192.168.55.18             
+3000/tcp                   ALLOW IN    192.168.55.19             
+3000/tcp                   ALLOW IN    192.168.55.20             
+3000/tcp                   ALLOW IN    192.168.55.21             
+3000/tcp                   ALLOW IN    192.168.55.22             
+3000/tcp                   ALLOW IN    192.168.55.23             
+3000/tcp                   ALLOW IN    192.168.55.24             
+3000/tcp                   ALLOW IN    192.168.55.25             
+3000/tcp                   ALLOW IN    192.168.55.26             
+3000/tcp                   ALLOW IN    192.168.55.27             
+3000/tcp                   ALLOW IN    192.168.55.28             
+3000/tcp                   ALLOW IN    192.168.55.29             
+3000/tcp                   ALLOW IN    192.168.55.30             
+3000/tcp                   ALLOW IN    192.168.55.91             
+3000/tcp                   ALLOW IN    192.168.55.92             
+3000/tcp                   ALLOW IN    192.168.55.93             
+3000/tcp                   ALLOW IN    192.168.55.94             
+3000/tcp                   ALLOW IN    192.168.55.95             
+3000/tcp                   ALLOW IN    192.168.55.96             
+3000/tcp                   ALLOW IN    192.168.55.97             
+3000/tcp                   ALLOW IN    192.168.55.98             
+3000/tcp                   ALLOW IN    192.168.55.99             
+3000/tcp                   ALLOW IN    192.168.55.100            
+3000/tcp                   ALLOW IN    192.168.55.101            
+3000/tcp                   ALLOW IN    192.168.55.102            
+3000/tcp                   ALLOW IN    192.168.55.103            
+3000/tcp                   ALLOW IN    192.168.55.104            
+3000/tcp                   ALLOW IN    192.168.55.105            
+3000/tcp                   ALLOW IN    192.168.55.106            
+3000/tcp                   ALLOW IN    192.168.55.107            
+3000/tcp                   ALLOW IN    192.168.55.108            
+3000/tcp                   ALLOW IN    192.168.55.109            
+3000/tcp                   ALLOW IN    192.168.55.110            
+3000/tcp                   ALLOW IN    192.168.55.111            
+3000/tcp                   ALLOW IN    192.168.55.112            
+3000/tcp                   ALLOW IN    192.168.55.113            
+3000/tcp                   ALLOW IN    192.168.55.114            
+3000/tcp                   ALLOW IN    192.168.55.115            
+3000/tcp                   ALLOW IN    192.168.55.116            
+3000/tcp                   ALLOW IN    192.168.55.117            
+3000/tcp                   ALLOW IN    192.168.55.118            
+3000/tcp                   ALLOW IN    192.168.55.119            
+3000/tcp                   ALLOW IN    192.168.55.120            
+3000/tcp                   ALLOW IN    192.168.55.121            
+3000/tcp                   ALLOW IN    192.168.55.122            
+3000/tcp                   ALLOW IN    192.168.55.123            
+3000/tcp                   ALLOW IN    192.168.55.124            
+3000/tcp                   ALLOW IN    192.168.55.125            
+3000/tcp                   ALLOW IN    192.168.55.126            
+3000/tcp                   ALLOW IN    192.168.55.127            
+3000/tcp                   ALLOW IN    192.168.55.128            
+22/tcp                     ALLOW IN    ::1                       
+9090/tcp                   ALLOW IN    ::1                       
+9100/tcp                   ALLOW IN    ::1                       
+
